@@ -1,0 +1,47 @@
+body {
+    background-color: #1b1b1b; /* Cor escura para dar um clima de mistério */
+    color: #f5f5f5;
+    font-family: "Bai Jamjuree", sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+button {
+    background-color: #4a4a4a;
+    color: white;
+    font-family: "Bai Jamjuree", sans-serif;
+    padding: 10px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #7f7f7f;
+}
+
+.passo {
+    display: none;
+}
+
+.passo.ativo {
+    display: block;
+}
+
+main {
+    text-align: center;
+    max-width: 90%;
+    padding: 20px;
+}
+
+img {
+    max-width: 90%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+

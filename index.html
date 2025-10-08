@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>Aventura na Biblioteca</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <p>Você é uma jovem comum, até que, procurando um livro sobre biologia, encontra um livro antigo em uma biblioteca velha sobre uma cidade vampira. O que você faz?</p>
+            <button class="btn-proximo" data-proximo="1">Abrir o livro e ler</button>
+            <button class="btn-proximo" data-proximo="2">Procurar o livro de biologia</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <p>Você abre o livro misterioso e começa a ler. Subitamente, uma luz forte te envolve e você é sugada para dentro da história. Agora, você está em uma cidade escura, cheia de sombras e mistérios.</p>
+            <button class="btn-proximo" data-proximo="3">Explorar a cidade vampira</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>Você decide continuar procurando o livro de biologia, mas, enquanto você caminha pela biblioteca, uma sombra estranha aparece no canto, se movendo lentamente em sua direção...</p>
+            <button class="btn-proximo" data-proximo="4">Investigar a sombra</button>
+            <button class="btn-proximo" data-proximo="5">Ignorar e continuar procurando o livro de biologia</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <p>Explorando a cidade, você encontra um vampiro misterioso que lhe oferece ajuda, mas algo não parece certo. Você sente que a cidade está viva, observando cada movimento seu.</p>
+            <button class="btn-proximo" data-proximo="6">Aceitar a ajuda do vampiro</button>
+            <button class="btn-proximo" data-proximo="7">Recusar a ajuda e continuar sua jornada</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <p>A sombra revela-se como uma figura sombria e te cerca com um olhar penetrante. Você sente um arrepio na espinha enquanto a criatura se aproxima...</p>
+            <button class="btn-proximo" data-proximo="6">Falar com a sombra</button>
+            <button class="btn-proximo" data-proximo="7">Fugir rapidamente para a saída da biblioteca</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>Você decide ignorar a sombra e continua procurando o livro de biologia. Mas a sensação de estar sendo observada cresce, e algo parece estranho na biblioteca...</p>
+            <button class="btn-proximo" data-proximo="6">Falar com o bibliotecário</button>
+            <button class="btn-proximo" data-proximo="7">Ignorar e continuar procurando o livro</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>Você fala com a sombra, que se revela ser uma entidade guardiã da biblioteca. Ela te oferece um desafio. Se você conseguir resolver, ganhará poder, mas se falhar, ficará presa nesse lugar.</p>
+            <button class="btn-proximo" data-proximo="8">Aceitar o desafio</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>Você corre para a saída, mas quando chega à porta, ela se fecha sozinha. Agora você está presa na biblioteca, cercada por sombras e mistérios.</p>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <p>Você aceita o desafio da sombra, resolvendo o enigma com sucesso. Como recompensa, você recebe um poder antigo, podendo agora manipular as sombras à sua vontade.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
